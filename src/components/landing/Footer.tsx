@@ -18,7 +18,7 @@ const Footer = () => {
             <div className="mt-6 flex gap-3">
               {[
                 { Icon: Facebook, href: "https://web.facebook.com/juniorentreprisecameroun", label: "Facebook" },
-                { Icon: Linkedin, href: "https://www.linkedin.com/company/junior-entreprise-cameroun", label: "LinkedIn" },
+                { Icon: Linkedin, href: "https://www.linkedin.com/in/junior-entreprise-cameroun-18a696128", label: "LinkedIn" },
                 { Icon: Twitter, href: "https://twitter.com/JECam12", label: "Twitter @JECam12" },
               ].map(({ Icon, href, label }) => (
                 <a
